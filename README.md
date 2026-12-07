@@ -164,7 +164,7 @@ Full-stack platform with product catalog, cart, auth, and order management.
 ## Activity Feed
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/YaraZuhd/terraform-github-practice/pull/2) in [YaraZuhd/terraform-github-practice](https://github.com/YaraZuhd/terraform-github-practice)
+1. 🎉 Merged PR [#2](https://github.com/YaraZuhd/react-training/pull/2) in [YaraZuhd/react-training](https://github.com/YaraZuhd/react-training)
 <!--END_SECTION:activity-->
 
 ---
